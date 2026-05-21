@@ -1,0 +1,78 @@
+# Pattern configuration for table detection
+table_patterns:
+  # Main table start patterns
+  table_start:
+    - pattern: 'Table\s+(\d+(?:\.\d+)?)\s*:\s*(.+?)(?:\s*\(Continued\))?$'
+      description: "Standard table format: Table N: Title"
+    - pattern: 'Table\s+(\d+(?:\.\d+)?)\s*[-–—]\s*(.+?)(?:\s*\(Continued\))?$'
+      description: "Alternative format: Table N - Title"
+  
+  # Table continuation markers
+  continuation:
+    - 'Continued on next page'
+    - '\(Continued\)'
+    - 'Table\s+\d+(?:\.\d+)?\s*:\s*.+?\s*\(Continued\)'
+  
+  # Table end markers (section headers, new tables)
+  section_headers:
+    - '^\d+\.\d+(?:\.\d+)?\s+[A-Z]'  # Section like "0.2.1 Interface Overview"
+    - '^[A-Z][A-Za-z\s]+:$'  # Headers ending with colon
+  
+  # Column header patterns for different table types
+  column_headers:
+    detailed_fields:
+      - 'FieldName'
+      - 'FieldType'
+      - 'FieldLength'
+      - 'Field Description'
+      - 'OtherNotes'
+    simple:
+      - 'Data Source'
+      - 'Load Type'
+      - 'Frequency'
+      - 'Notes'
+    generic:
+      - 'Field'
+      - 'Value'
+      - 'Description'
+
+# Processing configuration
+processing:
+  # Minimum lines to consider as a valid table
+  min_table_rows: 1
+  
+  # Maximum blank lines before considering table ended
+  max_blank_lines: 3
+  
+  # Page batch size for checkpointing
+  checkpoint_interval: 50
+  
+  # Enable parallel processing (currently sequential for safety)
+  parallel_enabled: false
+  
+  # Number of worker processes (if parallel enabled)
+  num_workers: 4
+
+# Output configuration
+output:
+  # CSV delimiter
+  csv_delimiter: ','
+  
+  # Include Excel output
+  generate_excel: true
+  
+  # Timestamp format for output files
+  timestamp_format: '%Y%m%d_%H%M%S'
+  
+  # CSV columns
+  csv_columns:
+    - table_number
+    - table_name
+    - column_name
+    - data_type
+    - field_length
+    - description
+    - other_notes
+    - page_start
+    - page_end
+    - extraction_timestamp

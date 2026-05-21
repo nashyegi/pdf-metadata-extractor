@@ -1,0 +1,132 @@
+================================================================================
+EXTRACTION VALIDATION REPORT
+================================================================================
+
+Tables Checked: 20
+Passed: 0
+Failed: 20
+Success Rate: 0.0%
+
+================================================================================
+ISSUES FOUND:
+================================================================================
+
+Table 575: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 600: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 567: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 113: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 16: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 306: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 133: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 103: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 297: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 393: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 90: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 236: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 91: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 15: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 207: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 549: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 203: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 267: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 291: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data
+
+Table 131: Unknown
+  Page: N/A
+  Extracted columns: 0
+  PDF columns: 0
+  Error: Table not found in extracted data

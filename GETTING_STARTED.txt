@@ -1,0 +1,80 @@
+================================================================================
+PDF METADATA EXTRACTOR - GETTING STARTED
+================================================================================
+
+STEP 1: INSTALL DEPENDENCIES
+----------------------------
+cd /Users/nareshyegireddi/extract_metadata
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+
+STEP 2: VERIFY INSTALLATION
+----------------------------
+python verify_setup.py
+
+Expected output: "✓ ALL CHECKS PASSED"
+
+
+STEP 3: PREPARE YOUR PDF
+----------------------------
+cp /path/to/your/document.pdf input/
+
+
+STEP 4: RUN EXTRACTION
+----------------------------
+python main.py --input input/your_document.pdf
+
+
+STEP 5: VIEW RESULTS
+----------------------------
+Output files will be in: output/
+- CSV file:   your_document_metadata_YYYYMMDD_HHMMSS.csv
+- Excel file: your_document_metadata_YYYYMMDD_HHMMSS.xlsx
+
+Open in Excel/Google Sheets and filter by table_name to see specific tables.
+
+
+STEP 6: CHECK LOGS (if needed)
+----------------------------
+cat logs/your_document_YYYYMMDD_HHMMSS.log
+
+
+ADVANCED OPTIONS
+----------------------------
+Resume interrupted processing:
+  python main.py --input input/large_file.pdf --resume
+
+Custom output directory:
+  python main.py --input input/file.pdf --output custom_output/
+
+View all options:
+  python main.py --help
+
+
+TROUBLESHOOTING
+----------------------------
+No tables found?
+  → Check logs/ directory for errors
+  → Verify PDF has text (not scanned images)
+  → Adjust patterns in config/patterns.yaml
+
+Installation issues?
+  → See INSTALLATION.md
+
+Need more help?
+  → See README.md for full documentation
+
+
+DOCUMENTATION FILES
+----------------------------
+README.md         - Comprehensive documentation
+QUICKSTART.md     - 5-minute quick start
+INSTALLATION.md   - Detailed installation guide
+ARCHITECTURE.md   - Technical architecture
+PROJECT_SUMMARY.md - Project overview
+
+================================================================================
+Ready to extract metadata! Place PDF in input/ and run main.py
+================================================================================
